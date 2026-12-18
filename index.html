@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ta"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A/L உயிரியல் MCQ</title>
+<style>
+:root{--bg:#f3f0ff;--card:#fff;--tx:#23203a;--bd:#e3def7;--ok:#bff0d4;--no:#ffd0d0}
+@media(prefers-color-scheme:dark){:root{--bg:#171428;--card:#241f3d;--tx:#f1eeff;--bd:#3b3563;--ok:#1d5a3b;--no:#6b2a33}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,"Noto Sans Tamil",sans-serif;background:var(--bg);color:var(--tx)}
+header{background:linear-gradient(135deg,#7c3aed,#ec4899 55%,#f59e0b);color:#fff;padding:26px 18px 34px;text-align:center;border-radius:0 0 28px 28px;box-shadow:0 8px 24px #7c3aed55}
+header h1{margin:0;font-size:1.5rem}header p{margin:6px 0 0;opacity:.9;font-size:.9rem}
+main{max-width:680px;margin:auto;padding:18px 14px 40px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.cat{border:0;border-radius:20px;color:#fff;padding:0;overflow:hidden;cursor:pointer;text-align:left;font:inherit;box-shadow:0 6px 16px #0003;transition:transform .15s}
+.cat:hover{transform:translateY(-4px) scale(1.01)}
+.cat .pic{height:96px;display:flex;align-items:center;justify-content:center;font-size:3.2rem;position:relative;background:#ffffff22}
+.cat .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cat .in{padding:12px 16px 16px;font-weight:700}
+.bar{height:8px;border-radius:8px;background:#ffffff44;margin-top:8px;overflow:hidden}.bar i{display:block;height:100%;background:#fff;border-radius:8px}
+.sm{font-size:.8rem;font-weight:400;opacity:.9}
+.back{border:0;border-radius:30px;padding:10px 18px;color:#fff;font:inherit;font-weight:700;cursor:pointer;margin-bottom:14px}
+.top{border-radius:20px;color:#fff;padding:16px;margin-bottom:14px;display:flex;gap:12px;align-items:center;box-shadow:0 6px 16px #0003}
+.top .e{font-size:2.4rem}.top h2{margin:0;font-size:1.1rem}
+.q{display:flex;gap:10px;align-items:center;width:100%;background:var(--card);border:2px solid var(--bd);border-radius:16px;padding:14px;margin-bottom:10px;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.q b{min-width:30px;height:30px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center}
+.q.ok{background:var(--ok)}.q.no{background:var(--no)}
+.qt{background:var(--card);border-radius:20px;padding:18px;font-size:1.1rem;font-weight:700;margin-bottom:14px;border-left:8px solid;box-shadow:0 4px 12px #0002}
+.o{display:flex;gap:10px;align-items:center;width:100%;background:var(--card);border:2px solid var(--bd);border-radius:16px;padding:14px;margin-bottom:10px;font:inherit;color:inherit;text-align:left;cursor:pointer;transition:.15s}
+.o:not(:disabled):hover{transform:translateX(4px)}
+.o span{min-width:30px;height:30px;border-radius:50%;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.o.ok{background:var(--ok);border-color:#22c55e}.o.no{background:var(--no);border-color:#ef4444}
+.msg{font-weight:800;font-size:1.15rem;margin:12px 0;padding:12px;border-radius:14px;text-align:center}
+.msg.ok{background:var(--ok)}.msg.no{background:var(--no)}
+.next{border:0;border-radius:30px;padding:12px 22px;color:#fff;font:inherit;font-weight:700;cursor:pointer;width:100%}
+.score{text-align:center;border-radius:24px;padding:22px;color:#fff;margin-top:16px;box-shadow:0 8px 20px #0003}
+.score .big{font-size:2.6rem;font-weight:800}
+.score button{margin-top:10px;border:0;border-radius:30px;padding:10px 20px;font:inherit;font-weight:700;cursor:pointer;background:#fff;color:#333}
+</style></head><body>
+<header><h1>🧬 A/L உயிரியல் MCQ</h1><p>இலங்கை பாடத்திட்டம் • பிரிவு வாரியாகப் பயிற்சி</p></header>
+<main id="app"></main>
+<script>
+const D=[
+["உயிரியல் அறிமுகம் & இரசாயன அடிப்படை",[
+["புரதங்களின் அடிப்படை அலகு எது?",["குளுக்கோஸ்","அமினோ அமிலம்","கொழுப்பமிலம்","நியூக்கிளியோடைடு"],1],
+["பெப்டைட் பிணைப்பு உருவாவது எவற்றுக்கிடையில்?",["அமினோ தொகுதி & கார்பொக்சில் தொகுதி","இரு அமினோ தொகுதிகள்","இரு கார்பொக்சில் தொகுதிகள்","சீனி & பொஸ்பேற்று"],0],
+["பின்வருவனவற்றுள் இருசக்கரைட்டு எது?",["குளுக்கோஸ்","புரக்டோஸ்","சுக்ரோஸ்","ஸ்டார்ச்"],2],
+["DNA இல் உள்ளதும் RNA இல் இல்லாததுமான நைதரசன் bases?",["அடினின்","தயமின்","யுராசில்","சைற்றோசின்"],1],
+["நொதியங்கள் (enzymes) என்பவை?",["கொழுப்பு ஊக்கிகள்","உயிரியல் ஊக்கிகள் (பெரும்பாலும் புரதம்)","ஹோர்மோன்கள்","கனியுப்புகள்"],1]]],
+["கல உயிரியல்",[
+["ATP பெருமளவில் உற்பத்தியாகும் நுண்ணுறுப்பு?",["ரைபோசோம்","கொல்கி உறுப்பு","மைட்டோகொண்ட்ரியா","லைசோசோம்"],2],
+["புரதத் தொகுப்பு நடைபெறும் இடம்?",["ரைபோசோம்","நியூக்கிளியோலஸ்","வெற்றிடம்","பெரோக்சிசோம்"],0],
+["தாவரக் கலச்சுவரின் பிரதான கூறு?",["கைட்டின்","செலுலோசு","பெப்டிடோகிளைக்கான்","ஸ்டார்ச்"],1],
+["இழையுருப்பிரிவில் நிறமூர்த்தங்கள் மத்திய கோட்டில் அணிவகுக்கும் நிலை?",["புரோபேசு","மெட்டாபேசு","அனாபேசு","டெலோபேசு"],1],
+["லைசோசோம்களில் காணப்படுவது?",["நீராற்பகுப்பு நொதியங்கள்","குளோரோபில்","DNA மட்டும்","ATP சின்தேசு"],0]]],
+["தாவர உடலியல்",[
+["ஒளிச்சேர்க்கையின் ஒளித்தாக்கம் நடைபெறும் இடம்?",["ஸ்ட்ரோமா","தைலக்காய்டு சவ்வு","மைட்டோகொண்ட்ரியா","கலச்சுவர்"],1],
+["நீரை வேரிலிருந்து இலைக்கு கடத்துவது?",["புளோயம்","சைலம்","கேம்பியம்","மேற்றோல்"],1],
+["கால்வின் சுழற்சியில் CO₂ ஐ நிலைப்படுத்தும் நொதியம்?",["அமைலேசு","RuBisCO","கட்டலேசு","லிப்பேசு"],1],
+["காப்புக் கலங்கள் (guard cells) தடித்து (turgid) ஆகும்போது இலைவாய்?",["மூடும்","திறக்கும்","மாற்றமில்லை","அழியும்"],1],
+["ஒக்சின் (auxin) இன் பிரதான தொழில்?",["கலநீட்சி","விதை உறங்குநிலை","பழம் பழுத்தல்","இலை உதிர்தல் மட்டும்"],0]]],
+["விலங்கு உடலியல்",[
+["நான்கு அறைகள் கொண்ட இதயம் உள்ளவை?",["மீன்கள்","நீர்நில வாழிகள்","பாலூட்டிகள்","புழுக்கள்"],2],
+["குருதியில் ஒட்சிசனை காவுவது?",["ஹீமோகுளோபின்","அல்புமின்","பைபிரினோஜன்","இன்சுலின்"],0],
+["இன்சுலினைச் சுரப்பது?",["ஈரல்","கணையத்தின் β கலங்கள்","அட்ரினல்","தைரொயிட்டு"],1],
+["சிறுநீரகத்தின் தொழிற்பாட்டு அலகு?",["நெப்ரோன்","நியூரோன்","அல்வியோலை","வில்லை"],0],
+["நரம்பிணைப்பில் (synapse) வெளியிடப்படும் நரம்புக் கடத்தி உதாரணம்?",["அசற்றைல்கோலீன்","இன்சுலின்","கிளைக்கோஜன்","தைரொக்சின்"],0]]],
+["மரபியல்",[
+["மென்டலின் ஒரு பண்புக் கலப்பு F₂ தோற்றவமைப்பு விகிதம்?",["1:1","3:1","9:3:3:1","1:2:1"],1],
+["ஹீமோபீலியா எவ்வாறு மரபுரிமையாகும்?",["ஓங்கு ஒடுக்கு உடல்","X-இணைந்த ஒடுங்கு","Y-இணைந்த","கலவழி மட்டும்"],1],
+["படியெடுத்தலின் (transcription) விளைவு?",["mRNA","புரதம்","DNA நகல்","ரைபோசோம்"],0],
+["டவுன் நோய்க்குறி (Down syndrome) காரணம்?",["Trisomy 21","Monosomy X","Trisomy 18","Triple X"],0],
+["Aa × Aa கலப்பில் aa சந்ததி விகிதம்?",["1/2","3/4","1/4","0"],2]]],
+["நுண்ணுயிரியல்",[
+["பக்றீரியக் கலச்சுவரின் சிறப்புக் கூறு?",["செலுலோசு","பெப்டிடோகிளைக்கான்","கைட்டின்","லிக்னின்"],1],
+["வைரசின் மரபுப்பொருள்?",["DNA அல்லது RNA","DNA மற்றும் RNA இரண்டும்","புரதம் மட்டும்","கொழுப்பு"],0],
+["பெனிசிலின் பெறப்படும் பங்கசு?",["Aspergillus","Penicillium","Rhizopus","Yeast"],1],
+["கிராம் நேர் (Gram +) பக்றீரியா கிராம் சாயமேற்றலில் தோன்றும் நிறம்?",["சிவப்பு","ஊதா","பச்சை","நிறமற்றது"],1],
+["பக்றீரியாக்கள் பெரும்பாலும் இனப்பெருக்கம் செய்வது?",["இரு கூற்றுப் பிளவு","மொட்டு விடல்","வித்தி","கருக்கட்டல்"],0]]],
+["சூழலியல்",[
+["உணவுச் சங்கிலியில் உற்பத்தியாளர்கள்?",["விலங்குகள்","பச்சைத் தாவரங்கள்","பங்கசுகள்","பக்றீரியா மட்டும்"],1],
+["ஒரு போசணை மட்டத்திலிருந்து அடுத்ததற்கு சக்தி கடத்தல் ஏறத்தாழ?",["90%","50%","10%","1%"],2],
+["நைதரசன் நிலைப்படுத்தும் பக்றீரியா (அவரைத் தாவர வேர்முண்டு)?",["Rhizobium","E. coli","Bacillus anthracis","Vibrio"],0],
+["ஓசோன் படலம் அழிவுக்கு முக்கிய காரணம்?",["CO₂","CFC","N₂","O₂"],1],
+["இலங்கை அடங்கும் உயிர்ப்பல்வகைமை 'hotspot'?",["அமேசன்","மேற்குத் தொடர்ச்சி மலை & இலங்கை","ஆர்க்டிக்","சகாரா"],1]]]];
+
+const C=[["#7c3aed","#a78bfa"],["#0891b2","#22d3ee"],["#16a34a","#4ade80"],["#e11d48","#fb7185"],["#ea580c","#fbbf24"],["#9333ea","#e879f9"],["#0d9488","#5eead4"]];
+const E=["🧪","🔬","🌿","🫀","🧬","🦠","🌏"];
+const g=i=>`linear-gradient(135deg,${C[i][0]},${C[i][1]})`;
+const A={};const app=document.getElementById("app");
+function home(){let h='<div class=grid>';
+D.forEach((c,i)=>{const n=(A[i]||[]).filter(x=>x!=null).length,t=c[1].length;
+h+=`<button class=cat style="background:${g(i)}" onclick="cat(${i})"><div class=pic>${E[i]}<img src="images/cat${i+1}.jpg" alt="" onerror="this.remove()"></div><div class=in>${c[0]}<div class=sm>${n}/${t} முடிந்தது</div><div class=bar><i style="width:${n/t*100}%"></i></div></div></button>`});
+app.innerHTML=h+'</div>'}
+function hdr(i){return `<button class=back style="background:${g(i)}" onclick="home()">← பிரிவுகள்</button><div class=top style="background:${g(i)}"><div class=e>${E[i]}</div><h2>${D[i][0]}</h2></div>`}
+function cat(i){A[i]=A[i]||[];const q=D[i][1],done=q.every((_,k)=>A[i][k]!=null);
+let h=hdr(i);
+q.forEach((x,k)=>{const a=A[i][k],c=a==null?"":a==x[2]?"ok":"no";
+h+=`<button class="q ${c}" onclick="ques(${i},${k})"><b style="background:${g(i)}">${k+1}</b><span>${x[0]}</span><span style="margin-left:auto">${a==null?"":a==x[2]?"✅":"❌"}</span></button>`});
+if(done){const s=q.filter((x,k)=>A[i][k]==x[2]).length,p=s/q.length;
+h+=`<div class=score style="background:${g(i)}"><div>${p>=.8?"🏆 அருமை!":p>=.5?"👍 நல்லது!":"💪 மீண்டும் முயலுங்கள்!"}</div><div class=big>${s} / ${q.length}</div><div>${Math.round(p*100)}%</div><button onclick="A[${i}]=[];cat(${i})">🔄 மீண்டும் முயற்சி</button></div>`}
+app.innerHTML=h;scrollTo(0,0)}
+function ques(i,k){const x=D[i][1][k],a=A[i][k];
+let h=hdr(i)+`<div class=qt style="border-color:${C[i][0]}">${k+1}. ${x[0]}</div>`;
+x[1].forEach((o,j)=>{const c=a==null?"":j==x[2]?"ok":j==a?"no":"";
+h+=`<button class="o ${c}" ${a!=null?"disabled":""} onclick="pick(${i},${k},${j})"><span style="background:${g(i)}">${"அஆஇஈ"[j]}</span>${o}</button>`});
+if(a!=null){h+=`<div class="msg ${a==x[2]?"ok":"no"}">${a==x[2]?"✅ சரி! 🎉":"❌ பிழை! சரியான விடை: "+x[1][x[2]]}</div>`;
+h+=k<D[i][1].length-1?`<button class=next style="background:${g(i)}" onclick="ques(${i},${k+1})">அடுத்த கேள்வி →</button>`:`<button class=next style="background:${g(i)}" onclick="cat(${i})">📊 முடிவைப் பார் →</button>`}
+app.innerHTML=h;scrollTo(0,0)}
+function pick(i,k,j){A[i][k]=j;ques(i,k)}
+home();
+</script></body></html>
